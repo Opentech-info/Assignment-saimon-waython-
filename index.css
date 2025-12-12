@@ -1,7 +1,20 @@
-* {
+/*  */
+
+html,
+body {
+  height: 100%;
   margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+}
+
+/* === FOOTER === */
+footer {
+  margin-top: auto;
+  background: whitesmoke;
+  color: #fe3535;
+  text-align: center;
+  padding: 2rem;
+  font-size: 14px;
+  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.5);
 }
 
 body {
@@ -12,10 +25,6 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-}
-
-main {
-  flex: 1;
 }
 
 /* === NAVBAR === */
@@ -58,18 +67,6 @@ main {
   color: white;
 }
 
-/* === FOOTER === */
-footer {
-  background: #111;
-  color: #ccc;
-  text-align: center;
-  padding: 2rem;
-  font-size: 14px;
-  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.5);
-  position: fixed;
-  top: 60%;
-}
-
 /* === RESPONSIVE === */
 @media (max-width: 768px) {
   .hero h1 {
@@ -84,4 +81,56 @@ footer {
     flex-direction: column;
     gap: 0.75rem;
   }
+}
+
+/* FORM STYEL  */
+
+/* Layout container */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 2rem;
+}
+
+/* Left text side */
+.left-text {
+  width: 50%;
+  font-size: 18px;
+}
+
+/* Login form on right side */
+.login-form {
+  width: 35%;
+  background: whitesmoke;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h2 {
+  margin-bottom: 1rem;
+}
+
+/* Form inputs */
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background: #fe3535;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #d42c2c;
 }
